@@ -9,7 +9,6 @@
 <h3 align="center">A passionate sofware Enginner Student of Peru.</h3>
 
 - 📫 How to reach me **Albertjesussilveraa@gmial.com**
-- 📫 How to reach me **pinguigalcr7@gmial.com**
 
 
 ```
