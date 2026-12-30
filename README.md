@@ -6,7 +6,7 @@
   <a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.herokuapp.com?lines=portafolio.com;Software+Engineer+Student;Full+Stack+Web+Developer;Artificial+Intelligence;DS%20|%20AI%20|%20ML%20Enthusiastic;Always%20learning%20new%20things&center=true&width=380&height=45"></a>
 </p>
 </h1>
-<h3 align="center">A passionate sofware Enginner Student of Peru.</h3>
+<h3 align="center">A passionate sofware Enginner of Peru.</h3>
 
 - 📫 How to reach me **Albertjesussilveraa@gmial.com**
 
